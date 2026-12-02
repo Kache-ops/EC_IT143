@@ -1,0 +1,3 @@
+-- Q: How to extract the first name from the Contact Name?
+-- A: Well, here is your problem...
+--    ContactName = 'Alejandra Camino'  ->  'Alejandra'
